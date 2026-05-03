@@ -1,11 +1,11 @@
-First Name	Sobrenome	Affiliation	Age	Location	Gender
-Leidenira	Hezoizokemairo		39	Hulaya	F
-Leomario	Onyzokae		30	Seringal	M
-Waldir	Makazokaese		35	Hulaya	M
-Marislayne	da Silva Zonazokairo		20	Cabeçeira do Seringal 2	F
-Andressa	Zuwizokero		28	Bacaiuval	F
-Eduardo	Realino Zaezae		11	Bacaiuval	M
-Valdirene	Zakenaizokero		43	Wazare	F
-Alana	Zokemazokero		29	Bacaiuval	F
-Claudiane	Quezo Zaezaé		40	Bacaiuval	F
-Ivone Kezoero			81	Bacaiuval	F
+speaker_id,first_name,last_name,display_name,affiliation,age,community,gender,language,role,name_authorized,notes
+PAB_SPK001,Leidenira,Hezoizokemairo,Leidenira Hezoizokemairo,,39,Hulaya,F,Paresi/Haliti,speaker,yes,
+PAB_SPK002,Leomario,Onyzokae,Leomario Onyzokae,,30,Seringal,M,Paresi/Haliti,speaker,yes,
+PAB_SPK003,Waldir,Makazokaese,Waldir Makazokaese,,35,Hulaya,M,Paresi/Haliti,speaker,yes,
+PAB_SPK004,Marislayne,da Silva Zonazokairo,Marislayne da Silva Zonazokairo,,20,Cabeçeira do Seringal 2,F,Paresi/Haliti,speaker,yes,
+PAB_SPK005,Andressa,Zuwizokero,Andressa Zuwizokero,,28,Bacaiuval,F,Paresi/Haliti,speaker,yes,
+PAB_SPK006,Eduardo,Realino Zaezae,Eduardo Realino Zaezae,,11,Bacaiuval,M,Paresi/Haliti,speaker,yes,
+PAB_SPK007,Valdirene,Zakenaizokero,Valdirene Zakenaizokero,,43,Wazare,F,Paresi/Haliti,speaker,yes,
+PAB_SPK008,Alana,Zokemazokero,Alana Zokemazokero,,29,Bacaiuval,F,Paresi/Haliti,speaker,yes,
+PAB_SPK009,Claudiane,Quezo Zaezaé,Claudiane Quezo Zaezaé,,40,Bacaiuval,F,Paresi/Haliti,speaker,yes,
+PAB_SPK010,Ivone,Kezoero,Ivone Kezoero,,81,Bacaiuval,F,Paresi/Haliti,speaker,yes,
