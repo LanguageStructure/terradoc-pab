@@ -59,7 +59,7 @@ Os demais participantes das gravações são listados em `metadata/speakers.csv`
 
 A inclusão de um participante em `metadata/speakers.csv` não implica automaticamente coautoria do repositório ou de publicações derivadas. Ao mesmo tempo, todos os direitos de atribuição, reconhecimento e controle comunitário sobre os dados devem ser respeitados.
 
-# terradoc-bor: Repositório de Áudios Bororo
+# terradoc-pab: Repositório de Áudios Haliti Paresi
 
 **Versão atual:** v1.0.0  
 **DOI:** 10.5281/zenodo.10.5281/zenodo.20007282  
